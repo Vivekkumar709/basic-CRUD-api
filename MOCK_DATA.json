@@ -1,13 +1,5 @@
 [
     {
-        "id": 3,
-        "first_name": "Hewe",
-        "last_name": "Rubinfajn",
-        "email": "hrubinfajn2@slate.com",
-        "gender": "Genderfluid",
-        "job_title": "Director of Sales"
-    },
-    {
         "id": 4,
         "first_name": "Earle",
         "last_name": "Gowan",
